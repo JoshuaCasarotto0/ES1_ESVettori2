@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    text-align: center;
+}
+
+h1, .titolo_risultato{
+    color: #263b5e;
+    font-size: 28px;
+    
+}
+
+input, select{
+    width: 120px;
+    border: 1px solid #b9b9b9;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+button{
+    background-color: #365b91;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #263f68;
+}
+
+
+.messaggio, .messaggio_atleti{
+    color: #ff0202;
+    font-weight: bold;
+}
+
+label{
+    color: #263b5e;
+    font-weight: bold;
+}
+
+hr {
+    width: 250px;
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px auto;
+}
